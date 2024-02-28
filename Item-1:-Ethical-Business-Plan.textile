@@ -22,7 +22,6 @@ Ethical issue: addictive design
 Safe guard: pop up every hour to stop user from swiping
 
 OKR 3 - Customer satisfaction
-
 Objective: keep track of customer satisfaction (?)
 Key results: collect surveys from 30% of users yearly
 Ethical issue: Catfishing, AI, privacy (surveys ask for user data on matches, etc.)
