@@ -1,19 +1,18 @@
 ***
-Long Term Vision Statement
+Goal:
+The goal of our company, You. I., is to spread happiness and wellbeing to all of its users. Our Dating app is designed to create genuine, long lasting bonds that are fulfilling for everyone involved. Unlike other dating platforms, You. I., is catered towards those who want to settle down and have a stable relationship status. 
 
-goal: form genuine long lasting bonds and relationships
-idea origination: dating apps are bad at creating relationships(soft bashing on competition). people can be lonely :(
-purpose/value/mission: make sure our users are safe
-key questions: impact?-we can help people find good relationships. why passionate?- bad experience with other dating apps
+Idea origination: 
+The Idea of the superior dating app originates from some of our founders’ own experiences with the lackluster results found in our competitors' apps. We’ve found that it is often the case that a vast majority of users on those aforementioned apps are simply on it for a short term payoff, not necessarily a long lasting relationship. We believe that this creates a toxic cycle that doesn't address the loneliness epidemic facing America. Therefore, in order to combat this issue, You. I. was born.
+
+purpose/value/mission:
+The purpose of You. I. is to create a space for people who are ready to find the one. We greatly value our users' emotions and time. Most importantly, Our team at You. I. have made it our mission to ensure our users' safety.
+
 
 ***
 Strategy with Ethical Impacts and Ethical Safeguards
 
-OKR 1 - Increase revenue
-Objective: Increase revenue in next 5 years
-Key results: increase revenue by 10-15% each year, increase stocks by (?)%, increase paid users by (?)%
-Ethical Issue: kinda pay to win (users who pay more will show up to more users, doesn’t give users who don’t pay as much; unfair to users who don’t pay)
-Safeguard: [in progress]
+Our first objective is to increase the revenue made by the platform within the next 5 years. We plan to increase our revenue by roughly 10-15% each year through raising the number of users investing in our paid services such as memberships by 6% and an increase of our stocks by 10% both over the next 5 years. Our paid memberships will allow members to be featured more frequently on the match screen, improving their chances of getting matched with other users. It will also remove all advertisements from being displayed on the platform and give members access to the incognito feature, allowing them to browse other users’ profiles privately. Although this may raise the issue that non-members will have lower chances of getting matched, the boost members receive will be boosted only by 10%. We will make sure that all users will still have similar and fair chances of being featured to others, members and non-members alike. 
 
 OKR 2 - Increase userbase 
 Objectives: Increase users signed up and user engagement
@@ -21,8 +20,4 @@ Key results: total users increase by 15% every year, desktop website traffic inc
 Ethical issue: addictive design
 Safe guard: pop up every hour to stop user from swiping
 
-OKR 3 - Customer satisfaction
-Objective: keep track of customer satisfaction (?)
-Key results: collect surveys from 30% of users yearly
-Ethical issue: Catfishing, AI, privacy (surveys ask for user data on matches, etc.)
-Safeguard: make sure that user can show their identity (ID, demographics), users can opt out of surveys (or be given a limited premium membership for doing it)
+Our third objective focuses on ensuring customer satisfaction by implementing strategies to monitor it effectively. This entails actively monitoring satisfaction metrics through the collection of surveys from at least 30% of users annually. However, ethical considerations surrounding catfishing, the use of AI, and privacy concerns arise, particularly as surveys request sensitive user data related to matches and interactions. To address these challenges, robust safeguards are proposed. Firstly, users would be required to verify their identity through means such as providing identification or demographic information, ensuring the integrity of survey responses. Additionally, users should have the autonomy to opt out of surveys if they so choose, respecting their privacy preferences. As an incentive for participation, users could be offered a limited premium membership, providing them with exclusive benefits while also contributing to the platform's data collection efforts. These measures not only prioritize ethical practices but also foster a culture of transparency and user empowerment within the platform, ultimately enhancing overall customer satisfaction and trust.
