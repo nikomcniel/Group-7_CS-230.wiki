@@ -1,60 +1,33 @@
-we love culture.
-
 **Diversity and Inclusion:**
 
-Inclusive Features:
+* Personal information customization: Users can disclose some personal information on their personal homepage, such as interests and hobbies, making it easier to find like-minded friends.
 
-Profile Customization: Allow users to express their individuality by customizing profiles with diverse options, catering to various interests, lifestyles, and relationship preferences.
+* Matching algorithm: When entering the program for the first time, there will be a group recommendation (you can choose to skip it, this is not necessary). For example, if you like basketball, you can check the "Basketball" option, and the system background will based on the label checked by the user ( can be added or deleted later) for weighting, and a complete algorithm is used to randomly recommend friends.
 
-Matching Algorithm: Design the matching algorithm to consider a broad range of compatibility factors, acknowledging that users have diverse values and priorities.
+* Diversity of activities: Small to large-scale activities are held regularly (participation is not mandatory), and recommended locations are provided on the main interface of the software. Activities can be organized by officials or individuals, providing alternative dating options for users who have difficulty making choices.
 
-Event Diversity: If the app hosts events or activities, ensure they cater to different interests and demographics, creating an inclusive space for all users.
+* Cultural Celebrations: During holidays in various countries, you can design an interface with their cultural characteristics on the homepage to further promote cultural diversity and inclusiveness.
 
-User Representation:
+**Open communication:**
 
-Image Diversity: Use a diverse range of images in marketing materials and app imagery, showcasing various ethnicities, ages, genders, and relationship types to resonate with a broad audience.
+* User survey: Send optional questionnaires to users every once in a while (you don’t have to do it, you can be rewarded with limited-time personalized expressions, etc.), so that the questionnaire is no longer a "boring test question", but a profitable one "Quiz"
 
-Success Stories: Highlight success stories that represent diverse backgrounds and relationship journeys, reinforcing the app's ability to cater to a wide range of users.
+* Direct message support: Open the instant feedback function so that users can report bugs in the software and further optimize the user experience. Active communication between the developer team and users is the company's focus.
 
-Cultural Celebrations: Acknowledge and celebrate cultural events and holidays within the app to make users from different backgrounds feel recognized and included.
+* Feedback forum: Unlike direct message support, the feedback forum is a channel for users to solve problems (the advantage is that enthusiastic users will provide feedback faster than the developer team)
 
+* In-app announcements: Contains update logs and important notifications. Promotion (dating activities) and advertising functions can be added in the future.
 
+* Transparency Reports: Enhance transparency by publishing regular transparency reports through in-app announcements detailing data practices, privacy measures, and community impact.
 
-**Open Communication:**
+**Security and Privacy:**
 
-Feedback Channels:
+* Permission Control: Provide users with granular control over who can view specific aspects of their profile, providing a sense of control over their information.
 
-User Surveys: Implement regular in-app surveys to collect feedback on user experiences, preferences, and suggestions for improvement.
+* End-to-end encryption: Encrypt private messages with end-to-end encryption to ensure users’ conversations are safe and protected.
 
-Direct Messaging Support: Allow users to directly message the support team within the app for personalized assistance and issue resolution.
+* Two-factor authentication: Provides optional two-factor authentication functionality to enhance the security of user accounts.
 
-Feedback Forum: Establish a community forum within the app where users can discuss features, propose ideas, and upvote suggestions, fostering a sense of collective decision-making.
+* Safety Tips: Regularly share safety tips and reminders within the app, especially during events like National Cybersecurity Awareness Month, to promote a safe online environment.
 
-In-App Announcements:
-
-Feature Highlights: Use in-app announcements to showcase new features, explaining how they enhance the user experience and addressing any user concerns preemptively.
-
-Community Updates: Share updates about the app's community, such as success stories, user milestones, and any partnerships that align with the app's values.
-
-Transparency Reports: Periodically release transparency reports through in-app announcements, detailing data practices, privacy measures, and community impact, enhancing transparency.
-
-
-
-**Safety and Privacy:**
-
-
-Privacy-Centric Design:
-
-Permission Controls: Offer granular controls for users to manage who sees specific aspects of their profile, providing a sense of control over their information.
-
-End-to-End Encryption: Implement end-to-end encryption for private messages, assuring users that their conversations are secure and protected.
-
-Two-Factor Authentication: Provide an optional two-factor authentication feature to enhance the security of user accounts.
-
-Educational Resources:
-
-Privacy Guides: Include in-app guides on best practices for maintaining privacy online, educating users about potential risks and steps they can take to protect themselves.
-
-Safety Tips: Periodically share safety tips and reminders within the app, especially during events like National Cybersecurity Awareness Month, promoting a secure online environment.
-
-Interactive Tutorials: Develop interactive tutorials or quizzes within the app to educate users about recognizing and avoiding common online safety pitfalls.
+* Interactive Tutorials: Develop interactive tutorials or quizzes within the app to educate users on identifying and avoiding common online security pitfalls.
