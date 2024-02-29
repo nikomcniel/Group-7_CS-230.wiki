@@ -28,6 +28,6 @@
 
 * Two-factor authentication: Provides optional two-factor authentication functionality to enhance the security of user accounts.
 
-* Safety Tips: Regularly share safety tips and reminders within the app, especially during events like National Cybersecurity Awareness Month, to promote a safe online environment.
+* Safety Tips: Regularly share safety tips and reminders within the app
 
 * Interactive Tutorials: Develop interactive tutorials or quizzes within the app to educate users on identifying and avoiding common online security pitfalls.
