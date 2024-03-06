@@ -35,11 +35,20 @@
 
 **A. Core values:** 
 * Customer Satisfaction (app store rating)
-    * h
+    * open to feedback from users, whether it be bugs or suggestions on how to improve the platform
 * Open communication 
+    * transparency reports: frequent updates available for our users, detailing data practices (let users know what we're using data for: to improve platform, not sell)
 * Social responsibility
+    * prevent bot accounts from being made to reduce spam or harmful redirections (like harmful links)
+    * against bullying/harassment
 * Ensure User Privacy
+    * we won't sell or give away user data to any third parties; all data is kept within the platform
+    * secure authentications (like eastbay duo authentication) to make sure no one has easy access (also prevent bot accounts)
+    * secure servers to keep user data in
+    * give users the option to choose what data they are willing to share
 * Diversity
+    * promoting all backgrounds, genders, sexual orientations, and identities
+        * include promotions celebrating from different cultures and backgrounds
 
 **B. Motivation:**
 * We want to make impact on society (we love to help people find perfect relationships)
