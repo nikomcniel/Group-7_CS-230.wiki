@@ -31,3 +31,24 @@
 * Safety Tips: Regularly share safety tips and reminders within the app
 
 * Interactive Tutorials: Develop interactive tutorials or quizzes within the app to educate users on identifying and avoiding common online security pitfalls.
+
+
+**A. Core values:** 
+* Customer Satisfaction (app store rating)
+    * h
+* Open communication 
+* Social responsibility
+* Ensure User Privacy
+* Diversity
+
+**B. Motivation:**
+* We want to make impact on society (we love to help people find perfect relationships)
+* We love to make it easier and more convenient to help people find their "special one"
+* We fear looking generic and being seen as a not genuine platform for love
+
+**C. Summary:**
+* Innovative
+* Customer-centric
+* Integrity-driven
+* Diversity
+
