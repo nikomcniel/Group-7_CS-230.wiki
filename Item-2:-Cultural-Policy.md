@@ -1,59 +1,9 @@
-**Diversity and Inclusion:**
-
-* Personal information customization: Users can disclose some personal information on their personal homepage, such as interests and hobbies, making it easier to find like-minded friends.
-
-* Matching algorithm: When entering the program for the first time, there will be a group recommendation (you can choose to skip it, this is not necessary). For example, if you like basketball, you can check the "Basketball" option, and the system background will based on the label checked by the user ( can be added or deleted later) for weighting, and a complete algorithm is used to randomly recommend friends.
-
-* Diversity of activities: Small to large-scale activities are held regularly (participation is not mandatory), and recommended locations are provided on the main interface of the software. Activities can be organized by officials or individuals, providing alternative dating options for users who have difficulty making choices.
-
-* Cultural Celebrations: During holidays in various countries, you can design an interface with their cultural characteristics on the homepage to further promote cultural diversity and inclusiveness.
-
-**Open communication:**
-
-* User survey: Send optional questionnaires to users every once in a while (you don’t have to do it, you can be rewarded with limited-time personalized expressions, etc.), so that the questionnaire is no longer a "boring test question", but a profitable one "Quiz"
-
-* Direct message support: Open the instant feedback function so that users can report bugs in the software and further optimize the user experience. Active communication between the developer team and users is the company's focus.
-
-* Feedback forum: Unlike direct message support, the feedback forum is a channel for users to solve problems (the advantage is that enthusiastic users will provide feedback faster than the developer team)
-
-* In-app announcements: Contains update logs and important notifications. Promotion (dating activities) and advertising functions can be added in the future.
-
-* Transparency Reports: Enhance transparency by publishing regular transparency reports through in-app announcements detailing data practices, privacy measures, and community impact.
-
-**Security and Privacy:**
-
-* Permission Control: Provide users with granular control over who can view specific aspects of their profile, providing a sense of control over their information.
-
-* End-to-end encryption: Encrypt private messages with end-to-end encryption to ensure users’ conversations are safe and protected.
-
-* Two-factor authentication: Provides optional two-factor authentication functionality to enhance the security of user accounts.
-
-* Safety Tips: Regularly share safety tips and reminders within the app
-
-* Interactive Tutorials: Develop interactive tutorials or quizzes within the app to educate users on identifying and avoiding common online security pitfalls.
-
-
 **A. Core values:** 
-* Customer Satisfaction (app store rating)
-    * open to feedback from users, whether it be bugs or suggestions on how to improve the platform
-* Open communication 
-    * transparency reports: frequent updates available for our users, detailing data practices (let users know what we're using data for: to improve platform, not sell)
-* Social responsibility
-    * prevent bot accounts from being made to reduce spam or harmful redirections (like harmful links)
-    * against bullying/harassment
-* Ensure User Privacy
-    * we won't sell or give away user data to any third parties; all data is kept within the platform
-    * secure authentications (like eastbay duo authentication) to make sure no one has easy access (also prevent bot accounts)
-    * secure servers to keep user data in
-    * give users the option to choose what data they are willing to share
-* Diversity
-    * promoting all backgrounds, genders, sexual orientations, and identities
-        * include promotions celebrating from different cultures and backgrounds
+We have 5 core values here at You.I. These values are what we always come back to when there's any confusion in the direction our company is taking. The first of our core values is customer satisfaction, measured through our app store rating and individual feedback received from our users. We take every one of their concerns seriously and try our best to address them. Our second core value is somewhat related to the first; open communication. We plan to frequently update our users on how their data is being used, which is strictly for improving the platform, not to sell. Our third core value has to do with our social responsibility as a dating app. We know that we must prevent bot accounts from bloating our service as well as potential harmful links and harassment. The fourth core value of ours is to ensure user privacy. User privacy is a growing concern so we plan to quell any potential worries our users might have. We will do this by implementing a secure authentication method upon logging in, secure servers to keep user data protected, and finally, giving the user the option to choose if they would like to share their data. Our final core value is diversity, You.I. is an app for everyone to meet anyone, therefore it is only natural that we don't exclude any user based on their background, gender, sexual orientation, and identity. We celebrate these differences and welcome them on our platform. 
+
 
 **B. Motivation:**
-* We want to make impact on society (we love to help people find perfect relationships)
-* We love to make it easier and more convenient to help people find their "special one"
-* We fear looking generic and being seen as a not genuine platform for love
+Our motivation encompasses not only the desire to impact society positively by facilitating meaningful relationships but also a passion for innovation and convenience. We are committed to leveraging technology to make the process of finding one's "special one" easier and more accessible. Alongside this, we are driven by a dedication to authenticity and sincerity, striving to differentiate ourselves from generic platforms and establish ourselves as a genuine force for love and connection. Additionally, our motivation extends to fostering exclusivity and diversity within our platform, ensuring that all individuals, regardless of background or orientation, feel valued and represented. Through these core values of impact, innovation, authenticity, and inclusivity, we aim to create a company that not only succeeds commercially but also makes a tangible difference in people's lives.
 
 **C. Summary:**
 * Innovative
