@@ -1,21 +1,21 @@
 ***
-Goal:
+**Goal:**
 The goal of our company, You. I., is to spread happiness and wellbeing to all of its users. Our Dating app is designed to create genuine, long lasting bonds that are fulfilling for everyone involved. Unlike other dating platforms, You. I., is catered towards those who want to settle down and have a stable relationship status. 
 
-Idea origination: 
+**Idea Origination:** 
 The Idea of the superior dating app originates from some of our founders’ own experiences with the lackluster results found in our competitors' apps. We’ve found that it is often the case that a vast majority of users on those aforementioned apps are simply on it for a short term payoff, not necessarily a long lasting relationship. We believe that this creates a toxic cycle that doesn't address the loneliness epidemic facing America. Therefore, in order to combat this issue, You. I. was born.
 
-purpose/value/mission:
+**Purpose/Value/Mission:**
 The purpose of You. I. is to create a space for people who are ready to find the one. We greatly value our users' emotions and time. Most importantly, Our team at You. I. have made it our mission to ensure our users' safety.
 
-Key Questions:
+**Key Questions:**
 Who is our main demographic? – Our main demographic is generation Z. As a team of people in this generation, we notice that most of our people are less likely to use dating apps compared to older generations. It is our goal to appeal specifically to generation Z and help people like us to find love.
-
+What problem do we aim to solve? – We aim to help people who want a real, serious relationship to find the perfect partner. Many of our competitors have a split user base: some users are looking for a serious relationship while others are looking for a more casual one. A clash in desires can make it hard for users to find the exact people they’re looking for. For a serious and long-term relationship, You. I. is the platform to go.
 
 ***
-Strategy with Ethical Impacts and Ethical Safeguards
+**Strategy with Ethical Impacts and Ethical Safeguards**
 
-OKR 1 - Increase Revenue
+**OKR 1 - Increase Revenue**
 
 Objective: Increase revenue in next 5 years
 Key results: increase revenue by 10-15% each year, increase stocks by 10%, increase paid users/memberships by 6%
@@ -25,7 +25,7 @@ Safeguard: Make sure members and non-members have fair chances of matches
 Our first objective is to increase the revenue made by the platform within the next 5 years. We plan to increase our revenue by roughly 10-15% each year through raising the number of users investing in our paid services such as memberships by 6% and an increase of our stocks by 10% both over the next 5 years. Our paid memberships will allow members to be featured more frequently on the match screen, improving their chances of getting matched with other users. It will also remove all advertisements from being displayed on the platform and give members access to the incognito feature, allowing them to browse other users’ profiles privately. Although this may raise the issue that non-members will have lower chances of getting matched, the boost members receive will be boosted only by 10%. We will make sure that all users will still have similar and fair chances of being featured to others, members and non-members alike. 
 
 
-OKR 2 - Increase Userbase and Platform Engagement
+**OKR 2 - Increase Userbase and Platform Engagement**
 
 Objectives: Increase users signed up and user engagement
 Key results: total users increase by 15% every year, desktop website traffic increases 15%, app downloads increases by 25%
@@ -34,7 +34,7 @@ Safe guard: pop up every hour to stop user from swiping
 
 Our second objective is to increase our user base and engagement on the platform. It is our goal to have our total number of users and desktop website traffic increase by approximately 15% every year, with app downloads increasing by 25%. Both the website and app will have features such as swipe matchmaking as a fun way for users to look for potential matches. This feature does raise the issue of addictive design, making it hard for users to pull away and spend too much time on the platform. However, You. I. does have a specific function to counter that. If the user has been swiping for an extended period of time, a pop-up notification will appear to remind the user to take a break and temporarily restrict them from continuing to swipe for a few minutes. The default timer of the notification appearing is set to 1 hour, however the user can set the timer to a shorter period of time.
 
-OKR 3 - Customer Satisfaction
+**OKR 3 - Customer Satisfaction**
 
 Objective: customer satisfaction
 Key results: collect surveys from 30% of users yearly
