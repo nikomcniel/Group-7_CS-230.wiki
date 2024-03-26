@@ -12,10 +12,9 @@ The Idea of the superior dating app originates from some of our founders’ own 
 #3 **Purpose/Value/Mission:**
 The purpose of You. I. is to create a space for people who are ready to find the one. We greatly value our users' emotions and time. Most importantly, Our team at You. I. have made it our mission to ensure our users' safety.
 
-**B4. Key Questions:**
-#1 Who is our main demographic? – Our main demographic is generation Z. As a team of people in this generation, we notice that most of our people are less likely to use dating apps compared to older generations. It is our goal to appeal specifically to generation Z and help people like us to find love.
-
-#2 What problem do we aim to solve? – We aim to help people who want a real, serious relationship to find the perfect partner. Many of our competitors have a split user base: some users are looking for a serious relationship while others are looking for a more casual one. A clash in desires can make it hard for users to find the exact people they’re looking for. For a serious and long-term relationship, You. I. is the platform to go.
+#4 **Key Questions:**
+##1 Who is our main demographic? – Our main demographic is generation Z. As a team of people in this generation, we notice that most of our people are less likely to use dating apps compared to older generations. It is our goal to appeal specifically to generation Z and help people like us to find love.
+##2 What problem do we aim to solve? – We aim to help people who want a real, serious relationship to find the perfect partner. Many of our competitors have a split user base: some users are looking for a serious relationship while others are looking for a more casual one. A clash in desires can make it hard for users to find the exact people they’re looking for. For a serious and long-term relationship, You. I. is the platform to go.
 
 ***
 **C. Strategy with Ethical Impacts and Ethical Safeguards**
