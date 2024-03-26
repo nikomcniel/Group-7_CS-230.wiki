@@ -24,7 +24,7 @@ The purpose of You. I. is to create a space for people who are ready to find the
 #1 OKR: Increase revenue in next 5 years
 #2 Metrics: increase revenue by 10-15% each year, increase stocks by 10%, increase paid users/memberships by 6%
 #3 Ethical Issue: pay to win (Users who pay through membership will be featured more. It’s unfair to users who don’t pay)
-#4 Ethical Safeguard: Make sure members and non-members have fair chances of matches
+#4 Ethical Safeguard: Make sure members and non-members have fair chances of appearing and finding matches
 
 Our first objective is to increase the revenue made by the platform within the next 5 years. We plan to increase our revenue by roughly 10-15% each year through raising the number of users investing in our paid services such as memberships by 6% and an increase of our stocks by 10% both over the next 5 years. Our paid memberships will allow members to be featured more frequently on the match screen, improving their chances of getting matched with other users. It will also remove all advertisements from being displayed on the platform and give members access to the incognito feature, allowing them to browse other users’ profiles privately. Although this may raise the issue that non-members will have lower chances of getting matched, the boost members receive will be boosted only by 10%. We will make sure that all users will still have similar and fair chances of being featured to others, members and non-members alike. 
 
