@@ -3,47 +3,47 @@
 ***
 **B. Long–Term Vision Statement**
 
-**B1. Goal:**
+#1 **Goal:**
 The goal of our company, You. I., is to spread happiness and wellbeing to all of its users. Our Dating app is designed to create genuine, long lasting bonds that are fulfilling for everyone involved. Unlike other dating platforms, You. I., is catered towards those who want to settle down and have a stable relationship status. 
 
-**B2. Idea Origination:** 
+#2 **Idea Origination:** 
 The Idea of the superior dating app originates from some of our founders’ own experiences with the lackluster results found in our competitors' apps. We’ve found that it is often the case that a vast majority of users on those aforementioned apps are simply on it for a short term payoff, not necessarily a long lasting relationship. We believe that this creates a toxic cycle that doesn't address the loneliness epidemic facing America. Therefore, in order to combat this issue, You. I. was born.
 
-**B3. Purpose/Value/Mission:**
+#3 **Purpose/Value/Mission:**
 The purpose of You. I. is to create a space for people who are ready to find the one. We greatly value our users' emotions and time. Most importantly, Our team at You. I. have made it our mission to ensure our users' safety.
 
 **B4. Key Questions:**
-Who is our main demographic? – Our main demographic is generation Z. As a team of people in this generation, we notice that most of our people are less likely to use dating apps compared to older generations. It is our goal to appeal specifically to generation Z and help people like us to find love.
+#1 Who is our main demographic? – Our main demographic is generation Z. As a team of people in this generation, we notice that most of our people are less likely to use dating apps compared to older generations. It is our goal to appeal specifically to generation Z and help people like us to find love.
 
-What problem do we aim to solve? – We aim to help people who want a real, serious relationship to find the perfect partner. Many of our competitors have a split user base: some users are looking for a serious relationship while others are looking for a more casual one. A clash in desires can make it hard for users to find the exact people they’re looking for. For a serious and long-term relationship, You. I. is the platform to go.
+#2 What problem do we aim to solve? – We aim to help people who want a real, serious relationship to find the perfect partner. Many of our competitors have a split user base: some users are looking for a serious relationship while others are looking for a more casual one. A clash in desires can make it hard for users to find the exact people they’re looking for. For a serious and long-term relationship, You. I. is the platform to go.
 
 ***
 **C. Strategy with Ethical Impacts and Ethical Safeguards**
 
 **OKR 1 - Increase Revenue**
 
-C1. Objective: Increase revenue in next 5 years
-C2. Key results: increase revenue by 10-15% each year, increase stocks by 10%, increase paid users/memberships by 6%
-C3. Ethical Issue: pay to win (Users who pay through membership will be featured more. It’s unfair to users who don’t pay)
-C4. Safeguard: Make sure members and non-members have fair chances of matches
+#1 Objective: Increase revenue in next 5 years
+#2 Key results: increase revenue by 10-15% each year, increase stocks by 10%, increase paid users/memberships by 6%
+#3 Ethical Issue: pay to win (Users who pay through membership will be featured more. It’s unfair to users who don’t pay)
+#4 Safeguard: Make sure members and non-members have fair chances of matches
 
 Our first objective is to increase the revenue made by the platform within the next 5 years. We plan to increase our revenue by roughly 10-15% each year through raising the number of users investing in our paid services such as memberships by 6% and an increase of our stocks by 10% both over the next 5 years. Our paid memberships will allow members to be featured more frequently on the match screen, improving their chances of getting matched with other users. It will also remove all advertisements from being displayed on the platform and give members access to the incognito feature, allowing them to browse other users’ profiles privately. Although this may raise the issue that non-members will have lower chances of getting matched, the boost members receive will be boosted only by 10%. We will make sure that all users will still have similar and fair chances of being featured to others, members and non-members alike. 
 
 
 **OKR 2 - Increase Userbase and Platform Engagement**
 
-C1. Objectives: Increase users signed up and user engagement
-C2. Key results: total users increase by 15% every year, desktop website traffic increases 15%, app downloads increases by 25%
-C3. Ethical issue: addictive design
-C4. Safe guard: pop up every hour to stop user from swiping
+#1 Objectives: Increase users signed up and user engagement
+#2 Key results: total users increase by 15% every year, desktop website traffic increases 15%, app downloads increases by 25%
+#3 Ethical issue: addictive design
+#4 Safe guard: pop up every hour to stop user from swiping
 
 Our second objective is to increase our user base and engagement on the platform. It is our goal to have our total number of users and desktop website traffic increase by approximately 15% every year, with app downloads increasing by 25%. Both the website and app will have features such as swipe matchmaking as a fun way for users to look for potential matches. This feature does raise the issue of addictive design, making it hard for users to pull away and spend too much time on the platform. However, You. I. does have a specific function to counter that. If the user has been swiping for an extended period of time, a pop-up notification will appear to remind the user to take a break and temporarily restrict them from continuing to swipe for a few minutes. The default timer of the notification appearing is set to 1 hour, however the user can set the timer to a shorter period of time.
 
 **OKR 3 - Customer Satisfaction**
 
-C1. Objective: customer satisfaction
-C2. Key results: collect surveys from 30% of users yearly
-C3. Ethical issue: Catfishing, AI, privacy (surveys ask for user data on matches, etc.)
-C4. Safeguard: make sure that user can show their identity (ID, demographics), users can opt out of surveys (or be given a limited premium membership for doing it)
+#1 Objective: customer satisfaction
+#2 Key results: collect surveys from 30% of users yearly
+#3 Ethical issue: Catfishing, AI, privacy (surveys ask for user data on matches, etc.)
+#4 Safeguard: make sure that user can show their identity (ID, demographics), users can opt out of surveys (or be given a limited premium membership for doing it)
 
 Our third objective focuses on ensuring customer satisfaction by implementing strategies to monitor it effectively. This entails actively monitoring satisfaction metrics through the collection of surveys from at least 30% of users annually. However, ethical considerations surrounding catfishing, the use of AI, and privacy concerns arise, particularly as surveys request sensitive user data related to matches and interactions. To address these challenges, robust safeguards are proposed. Firstly, users would be required to verify their identity through means such as providing identification or demographic information, ensuring the integrity of survey responses. Additionally, users should have the autonomy to opt out of surveys if they so choose, respecting their privacy preferences. As an incentive for participation, users could be offered a limited premium membership, providing them with exclusive benefits while also contributing to the platform's data collection efforts. These measures not only prioritize ethical practices but also foster a culture of transparency and user empowerment within the platform, ultimately enhancing overall customer satisfaction and trust.
