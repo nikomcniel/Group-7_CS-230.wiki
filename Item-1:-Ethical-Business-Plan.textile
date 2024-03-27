@@ -22,7 +22,7 @@ The purpose of You. I. is to create a space for people who are ready to find the
 **OKR 1 - Increase Revenue**
 
 #1 OKR: Increase revenue in next 5 years
-#2 Metrics: increase revenue by 10-15% each year, increase stocks by 10%, increase paid users/memberships by 6%
+#2 Metrics: Increase revenue by 10-15% each year, increase stock value by 10%, increase paid users/memberships by 6%
 #3 Ethical Issue: pay to win (Users who pay through membership will be featured more. It’s unfair to users who don’t pay)
 #4 Ethical Safeguard: Make sure members and non-members have fair chances of appearing and finding matches
 
@@ -31,18 +31,18 @@ Our first objective is to increase the revenue made by the platform within the n
 
 **OKR 2 - Increase Userbase and Platform Engagement**
 
-#1 OKR: Increase users signed up and user engagement
-#2 Metrics: total users increase by 15% every year, desktop website traffic increases 15%, app downloads increases by 25%
-#3 Ethical issue: addictive design
-#4 Ethical Safeguard: pop up every hour to stop user from swiping
+#1 OKR: Increase users signed up and user engagement.
+#2 Metrics: total users increase by 15% every year, desktop website traffic increases 15%, app downloads increase by 25%.
+#3 Ethical issue: Addictive design.
+#4 Ethical Safeguard: pop up every hour to stop user from swiping.
 
 Our second objective is to increase our user base and engagement on the platform. It is our goal to have our total number of users and desktop website traffic increase by approximately 15% every year, with app downloads increasing by 25%. Both the website and app will have features such as swipe matchmaking as a fun way for users to look for potential matches. This feature does raise the issue of addictive design, making it hard for users to pull away and spend too much time on the platform. However, You. I. does have a specific function to counter that. If the user has been swiping for an extended period of time, a pop-up notification will appear to remind the user to take a break and temporarily restrict them from continuing to swipe for a few minutes. The default timer of the notification appearing is set to 1 hour, however the user can set the timer to a shorter period of time.
 
 **OKR 3 - Customer Satisfaction**
 
 #1 OKR: Customer Satisfaction
-#2 Metrics: collect surveys from 30% of users yearly
+#2 Metrics: collect surveys from 30% of users yearly.
 #3 Ethical issue: Catfishing, AI, privacy (surveys ask for user data on matches, etc.)
-#4 Ethical Safeguard: make sure that user can show their identity (ID, demographics), users can opt out of surveys (or be given a limited premium membership for doing it)
+#4 Ethical Safeguard: Make sure that user can show their identity (ID, demographics), users can opt out of surveys (or be given a limited premium membership for doing it)
 
 Our third objective focuses on ensuring customer satisfaction by implementing strategies to monitor it effectively. This entails actively monitoring satisfaction metrics through the collection of surveys from at least 30% of users annually. However, ethical considerations surrounding catfishing, the use of AI, and privacy concerns arise, particularly as surveys request sensitive user data related to matches and interactions. To address these challenges, robust safeguards are proposed. Firstly, users would be required to verify their identity through means such as providing identification or demographic information, ensuring the integrity of survey responses. Additionally, users should have the autonomy to opt out of surveys if they so choose, respecting their privacy preferences. As an incentive for participation, users could be offered a limited premium membership, providing them with exclusive benefits while also contributing to the platform's data collection efforts. These measures not only prioritize ethical practices but also foster a culture of transparency and user empowerment within the platform, ultimately enhancing overall customer satisfaction and trust.
