@@ -1,10 +1,10 @@
 **A. Core Items**
 #1 **User Authenticity and Transparency**
-* Meaning: **This policy aims to promote genuine connections and trust among users. It should address:**
-* Encouraging truthful profiles and information
-* Prohibition of impersonation and deceptive practices
-* Measures to prevent catfishing and fake profiles
-* Transparency about algorithms and user matching processes
+Meaning: **This policy aims to promote genuine connections and trust among users. It should address:**
+Encouraging truthful profiles and information
+Prohibition of impersonation and deceptive practices
+Measures to prevent catfishing and fake profiles
+Transparency about algorithms and user matching processes
 
 
 **B. Board**
