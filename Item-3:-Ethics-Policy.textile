@@ -1,10 +1,24 @@
 **A. Core Items**
 #1 **User Authenticity and Transparency**
-Meaning: This policy aims to promote genuine connections and trust among users. It should address:
+Meaning - This policy aims to promote genuine connections and trust among users. It should address:
 ** Encouraging truthful profiles and information
 ** Prohibition of impersonation and deceptive practices
 ** Measures to prevent catfishing and fake profiles
 ** Transparency about algorithms and user matching processes
+#2 **Responsible Advertising and Monetization**
+Meaning - This policy ensures ethical practices in advertising and generating revenue. It should address:
+** Clear distinction between organic profiles and sponsored content
+** Ban on misleading or deceptive advertisements
+** Transparency about data collection and use for advertising purposes
+** Prohibition of discriminatory advertising practices
+#3 **Responsible Use of Data and User Privacy**
+Meaning - This policy ensures user data is collected, stored, and used ethically:
+** Compliance with relevant data privacy regulations
+** Transparency about user data collection practices
+** Providing users with control over their data and privacy settings
+** Clear guidelines on data security and breach prevention
+
+
 
 
 **B. Board**
