@@ -17,7 +17,12 @@ Meaning - This policy ensures user data is collected, stored, and used ethically
 ** Transparency about user data collection practices
 ** Providing users with control over their data and privacy settings
 ** Clear guidelines on data security and breach prevention
-
+#4 **Employee Conduct and Company Culture**
+Meaning - This policy aims to foster a respectful and ethical work environment, with zero tolerance for discrimination or harassment. It should address:
+** Positive company culture
+** Responsible business practices
+** Hold employees accountable for their conduct and behavior
+** Importance of work-life balance and provide support and flexibility to help employees manage their personal and professional responsibilities
 
 
 
