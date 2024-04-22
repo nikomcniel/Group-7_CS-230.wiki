@@ -32,7 +32,7 @@ Our paid memberships will allow members to be featured more frequently on the ma
 
 #1 OKR: Increase user engagement on the platform within the next 5 years. Both the website and app will have features such as swipe matchmaking as a fun way for users to look for potential matches. 
 #2 Metrics: It is our goal to increase desktop website traffic by 15% and mobile app traffic increases by 25%.
-#3 Ethical issue: This feature does raise the issue of addictive design, making it hard for users to pull away and spend too much time on the platform. Addictive design may lead to potential mental health issues.
+#3 Ethical Issue: This feature does raise the issue of addictive design, making it hard for users to pull away and spend too much time on the platform. Addictive design may lead to potential mental health issues.
 #4 Ethical Safeguard: You. I. has a specific function to counter addictive design. If the user has been swiping for an extended period of time, a pop-up notification will appear to remind the user to take a break and temporarily restrict them from continuing to swipe for a few minutes. The default timer of the notification appearing is set to 1 hour, however the user can set the timer to a shorter period of time.
 
 
@@ -40,6 +40,6 @@ Our paid memberships will allow members to be featured more frequently on the ma
 
 #1 OKR:  Increase user base customer satisfaction by the next year.
 #2 Metrics: Increase online advertisements by 5%, reduce customer support response time by 100%, total users increase by 10%.
-#3 Ethical issue: The biggest issues with our advertisements are false advertisements with misinformation. People may be skeptical that we would be lying to them about our platform in order to gain their interest and support, leading to disappointment and distrust in our platform and furthermore the company as a whole.
+#3 Ethical Issue: The biggest issues with our advertisements are false advertisements with misinformation. People may be skeptical that we would be lying to them about our platform in order to gain their interest and support, leading to disappointment and distrust in our platform and furthermore the company as a whole.
 #4 Ethical Safeguard: We will ensure product transparency and honesty of our plans with the platform. Here at You. I. we believe that our users have the right to know exactly what we have to offer, both quickly and efficiently.
 
