@@ -21,28 +21,25 @@ The purpose of You. I. is to create a space for people who are ready to find the
 
 **OKR 1 - Increase Revenue**
 
-#1 OKR: Increase revenue in next 5 years
-#2 Metrics: Increase revenue by 10-15% each year, increase stock value by 10%, increase paid users/memberships by 6%
-#3 Ethical Issue: pay to win (Users who pay through membership will be featured more. It’s unfair to users who don’t pay)
-#4 Ethical Safeguard: Make sure members and non-members have fair chances of appearing and finding matches
+#1 Objective: Increase the revenue made by the platform within the next 5 years.
+#2 Metrics: We plan to increase our revenue by roughly 10-15% each year through raising the number of users investing in our paid services such as memberships by 6% and an increase of our stock value by 10% both over the next 5 years.
+Our paid memberships will allow members to be featured more frequently on the match screen, improving their chances of getting matched with other users. It will also remove all advertisements from being displayed on the platform and give members access to the incognito feature, allowing them to browse other users’ profiles privately.
+#3 Ethical Issue: This raises the issue that non-members will have lower chances of getting matched. There's a concern about fairness and inclusivity on the platform. Non-members might feel disadvantaged compared to paying members, which could lead to dissatisfaction and potentially discourage them from using the platform.
+#4 Ethical Safeguard: The boost members receive will be boosted only by 10%. We will make sure that all users will still have similar and fair chances of being featured to others, members and non-members alike. By maintaining fairness and inclusivity, we aim to create a positive and equitable experience for all users, regardless of their membership status.
 
-Our first objective is to increase the revenue made by the platform within the next 5 years. We plan to increase our revenue by roughly 10-15% each year through raising the number of users investing in our paid services such as memberships by 6% and an increase of our stocks by 10% both over the next 5 years. Our paid memberships will allow members to be featured more frequently on the match screen, improving their chances of getting matched with other users. It will also remove all advertisements from being displayed on the platform and give members access to the incognito feature, allowing them to browse other users’ profiles privately. Although this may raise the issue that non-members will have lower chances of getting matched, the boost members receive will be boosted only by 10%. We will make sure that all users will still have similar and fair chances of being featured to others, members and non-members alike. 
+
+**OKR 2 - Increase Platform Engagement**
+
+#1 OKR: Increase user engagement on the platform within the next 5 years. Both the website and app will have features such as swipe matchmaking as a fun way for users to look for potential matches. 
+#2 Metrics: It is our goal to increase desktop website traffic by 15% and mobile app traffic increases by 25%.
+#3 Ethical issue: This feature does raise the issue of addictive design, making it hard for users to pull away and spend too much time on the platform. Addictive design may lead to potential mental health issues.
+#4 Ethical Safeguard: You. I. has a specific function to counter addictive design. If the user has been swiping for an extended period of time, a pop-up notification will appear to remind the user to take a break and temporarily restrict them from continuing to swipe for a few minutes. The default timer of the notification appearing is set to 1 hour, however the user can set the timer to a shorter period of time.
 
 
-**OKR 2 - Increase Userbase and Platform Engagement**
+**OKR 3 - Increase Userbase and Customer Satisfaction**
 
-#1 OKR: Increase users signed up and user engagement.
-#2 Metrics: total users increase by 15% every year, desktop website traffic increases 15%, app downloads increase by 25%.
-#3 Ethical issue: Addictive design.
-#4 Ethical Safeguard: pop up every hour to stop user from swiping.
-
-Our second objective is to increase our user base and engagement on the platform. It is our goal to have our total number of users and desktop website traffic increase by approximately 15% every year, with app downloads increasing by 25%. Both the website and app will have features such as swipe matchmaking as a fun way for users to look for potential matches. This feature does raise the issue of addictive design, making it hard for users to pull away and spend too much time on the platform. However, You. I. does have a specific function to counter that. If the user has been swiping for an extended period of time, a pop-up notification will appear to remind the user to take a break and temporarily restrict them from continuing to swipe for a few minutes. The default timer of the notification appearing is set to 1 hour, however the user can set the timer to a shorter period of time.
-
-**OKR 3 - Customer Satisfaction**
-
-#1 OKR: Customer Satisfaction
+#1 OKR:  Increase user base customer satisfaction by the next year.
 #2 Metrics: collect surveys from 30% of users yearly.
-#3 Ethical issue: Catfishing, AI, privacy (surveys ask for user data on matches, etc.)
-#4 Ethical Safeguard: Make sure that user can show their identity (ID, demographics), users can opt out of surveys (or be given a limited premium membership for doing it)
+#3 Ethical issue: The biggest issues with our advertisements are false advertisements with misinformation. People may be skeptical that we would be lying to them about our platform in order to gain their interest and support, leading to disappointment and distrust in our platform and furthermore the company as a whole.
+#4 Ethical Safeguard: We will ensure product transparency and honesty of our plans with the platform. Here at You. I. we believe that our users have the right to know exactly what we have to offer, both quickly and efficiently.
 
-Our third objective focuses on ensuring customer satisfaction by implementing strategies to monitor it effectively. This entails actively monitoring satisfaction metrics through the collection of surveys from at least 30% of users annually. However, ethical considerations surrounding catfishing, the use of AI, and privacy concerns arise, particularly as surveys request sensitive user data related to matches and interactions. To address these challenges, robust safeguards are proposed. Firstly, users would be required to verify their identity through means such as providing identification or demographic information, ensuring the integrity of survey responses. Additionally, users should have the autonomy to opt out of surveys if they so choose, respecting their privacy preferences. As an incentive for participation, users could be offered a limited premium membership, providing them with exclusive benefits while also contributing to the platform's data collection efforts. These measures not only prioritize ethical practices but also foster a culture of transparency and user empowerment within the platform, ultimately enhancing overall customer satisfaction and trust.
