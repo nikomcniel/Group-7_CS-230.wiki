@@ -21,24 +21,24 @@ The purpose of You. I. is to create a space for people who are ready to find the
 
 **OKR 1 - Increase Revenue**
 
-#1 Objective: Increase the revenue made by the platform within the next 5 years.
-#2 Metrics: We plan to increase our revenue by roughly 10-15% each year through raising the number of users investing in our paid services such as memberships by 6% and an increase of our stock value by 10% both over the next 5 years.
-#3 Ethical Issue: Our paid memberships will allow members to be featured more frequently on the match screen, improving their chances of getting matched with other users. This raises the issue that non-members will have lower chances of getting matched. There's a concern about fairness and inclusivity on the platform. Non-members might feel disadvantaged compared to paying members, which could lead to dissatisfaction and potentially discourage them from using the platform.
-#4 Ethical Safeguard: The boost members receive will be boosted only by 10%. We will make sure that all users will still have similar and fair chances of being featured to others, members and non-members alike. By maintaining fairness and inclusivity, we aim to create a positive and equitable experience for all users, regardless of their membership status.
+#1 C.1 Objective: Increase the revenue made by the platform within the next 5 years.
+#2 C.2 Metrics: We plan to increase our revenue by roughly 10-15% each year through raising the number of users investing in our paid services such as memberships by 6% and an increase of our stock value by 10% both over the next 5 years.
+#3 C.3 Ethical Issue: Our paid memberships will allow members to be featured more frequently on the match screen, improving their chances of getting matched with other users. This raises the issue that non-members will have lower chances of getting matched. There's a concern about fairness and inclusivity on the platform. Non-members might feel disadvantaged compared to paying members, which could lead to dissatisfaction and potentially discourage them from using the platform.
+#4 C.4 Ethical Safeguard: The boost members receive will be boosted only by 10%. We will make sure that all users will still have similar and fair chances of being featured to others, members and non-members alike. By maintaining fairness and inclusivity, we aim to create a positive and equitable experience for all users, regardless of their membership status.
 
 
 **OKR 2 - Increase Platform Engagement**
 
-#1 OKR: Increase user engagement on the platform within the next 5 years. Both the website and app will have features such as swipe matchmaking as a fun way for users to look for potential matches. 
-#2 Metrics: It is our goal to increase desktop website traffic by 15%,mobile app traffic increases by 25%, and user session length by 5%. 
-#3 Ethical Issue: This feature does raise the issue of addictive design, making it hard for users to pull away and spend too much time on the platform. Addictive design may lead to potential mental health issues.
-#4 Ethical Safeguard: You. I. has a specific function to counter addictive design. If the user has been swiping for an extended period of time, a pop-up notification will appear to remind the user to take a break and temporarily restrict them from continuing to swipe for a few minutes. The default timer of the notification appearing is set to 1 hour, however the user can set the timer to a shorter period of time.
+#1 C.1 OKR: Increase user engagement on the platform within the next 5 years. Both the website and app will have features such as swipe matchmaking as a fun way for users to look for potential matches. 
+#2 C.2 Metrics: It is our goal to increase desktop website traffic by 15%,mobile app traffic increases by 25%, and user session length by 5%. 
+#3 C.3 Ethical Issue: This feature does raise the issue of addictive design, making it hard for users to pull away and spend too much time on the platform. Addictive design may lead to potential mental health issues.
+#4 C.4 Ethical Safeguard: You. I. has a specific function to counter addictive design. If the user has been swiping for an extended period of time, a pop-up notification will appear to remind the user to take a break and temporarily restrict them from continuing to swipe for a few minutes. The default timer of the notification appearing is set to 1 hour, however the user can set the timer to a shorter period of time.
 
 
 **OKR 3 - Increase Userbase and Customer Satisfaction**
 
-#1 OKR:  Increase user base customer satisfaction by the next year.
-#2 Metrics: Increase online advertisements by 5%, reduce customer support response time by 100%, total users increase by 10%.
-#3 Ethical Issue: The biggest issues with our advertisements are false advertisements with misinformation. People may be skeptical that we would be lying to them about our platform in order to gain their interest and support, leading to disappointment and distrust in our platform and furthermore the company as a whole.
-#4 Ethical Safeguard: We will ensure product transparency and honesty of our plans with the platform. Here at You. I. we believe that our users have the right to know exactly what we have to offer, both quickly and efficiently.
+#1 C.1 OKR:  Increase user base customer satisfaction by the next year.
+#2 C.2 Metrics: Increase online advertisements by 5%, reduce customer support response time by 100%, total users increase by 10%.
+#3 C.3 Ethical Issue: The biggest issues with our advertisements are false advertisements with misinformation. People may be skeptical that we would be lying to them about our platform in order to gain their interest and support, leading to disappointment and distrust in our platform and furthermore the company as a whole.
+#4 C.4 Ethical Safeguard: We will ensure product transparency and honesty of our plans with the platform. Here at You. I. we believe that our users have the right to know exactly what we have to offer, both quickly and efficiently.
 
